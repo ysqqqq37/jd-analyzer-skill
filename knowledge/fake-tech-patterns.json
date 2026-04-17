@@ -1,0 +1,58 @@
+[
+  {
+    "title_pattern": ["数据分析师", "数据分析"],
+    "fake_signals": ["熟练使用Excel", "制作周报", "制作月报", "数据汇总", "数据统计", "报表", "BI看板"],
+    "real_identity": "出报表的",
+    "red_flag_level": 4,
+    "real_tech_signals": ["A/B实验设计", "因果推断", "特征工程", "机器学习建模", "SQL优化", "数据仓库设计"]
+  },
+  {
+    "title_pattern": ["算法工程师", "AI算法"],
+    "fake_signals": ["调用大模型接口", "prompt工程", "prompt优化", "模型微调（仅调参）", "API对接"],
+    "real_identity": "调API的",
+    "red_flag_level": 3,
+    "real_tech_signals": ["模型架构设计", "训练框架开发", "分布式训练", "模型压缩/蒸馏", "推理优化", "论文复现"]
+  },
+  {
+    "title_pattern": ["SRE工程师", "运维工程师", "平台运维"],
+    "fake_signals": ["编写shell脚本", "处理工单", "日常巡检", "监控配置", "告警处理"],
+    "real_identity": "运维+写脚本的",
+    "red_flag_level": 3,
+    "real_tech_signals": ["自动化平台开发", "容量规划", "混沌工程", "服务网格", "容器编排优化", "性能调优"]
+  },
+  {
+    "title_pattern": ["前端工程师", "Web前端"],
+    "fake_signals": ["还原设计稿", "使用UI组件库", "切图", "页面制作", "HTML/CSS"],
+    "real_identity": "切图+套模板的",
+    "red_flag_level": 3,
+    "real_tech_signals": ["前端架构设计", "性能优化（LCP/FID/CLS）", "微前端", "编译工具开发", "跨端方案设计", "WebGL/WebAssembly"]
+  },
+  {
+    "title_pattern": ["AI工程师", "AIGC工程师", "大模型工程师"],
+    "fake_signals": ["数据标注", "模型评测", "prompt优化", "数据清洗", "数据整理"],
+    "real_identity": "标数据的",
+    "red_flag_level": 4,
+    "real_tech_signals": ["模型训练", "RLHF", "RAG系统设计", "Agent框架开发", "向量数据库优化", "推理引擎优化"]
+  },
+  {
+    "title_pattern": ["后端工程师", "服务端工程师"],
+    "fake_signals": ["CRUD开发", "接口开发", "管理后台", "写API", "增删改查"],
+    "real_identity": "写CRUD的",
+    "red_flag_level": 2,
+    "real_tech_signals": ["高并发架构", "分布式系统设计", "消息队列", "缓存策略", "数据库优化", "微服务治理"]
+  },
+  {
+    "title_pattern": ["测试开发工程师", "测试工程师"],
+    "fake_signals": ["手工测试", "功能测试", "用例编写", "bug记录"],
+    "real_identity": "点工测试",
+    "red_flag_level": 3,
+    "real_tech_signals": ["测试框架开发", "自动化测试平台", "性能测试", "持续集成", "代码覆盖率", "模糊测试"]
+  },
+  {
+    "title_pattern": ["产品经理", "产品策划"],
+    "fake_signals": ["需求收集", "会议纪要", "竞品分析（仅截图）", "原型绘制"],
+    "real_identity": "画原型的/传话筒",
+    "red_flag_level": 3,
+    "real_tech_signals": ["产品架构设计", "商业化策略", "增长模型", "数据驱动决策", "用户研究方法论"]
+  }
+]

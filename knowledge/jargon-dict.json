@@ -1,0 +1,318 @@
+{
+  "version": "0.1",
+  "description": "JD分析黑话词库，按类别分组",
+  "categories": {
+    "包装话术": [
+      {
+        "term": "赋能",
+        "industry": ["互联网", "SaaS"],
+        "real_meaning": "提供工具/资源/权限支持（往往资源很少）",
+        "red_flag_level": 3,
+        "translation": "你会得到很少的实质资源，但被期望做出很大成果",
+        "examples": ["为客户提供赋能", "赋能业务团队"]
+      },
+      {
+        "term": "沉淀",
+        "industry": ["互联网"],
+        "real_meaning": "写文档/总结（可能没人看）",
+        "red_flag_level": 4,
+        "translation": "你的主要产出可能是没人看的文档和PPT",
+        "examples": ["沉淀技术体系", "沉淀方法论"]
+      },
+      {
+        "term": "抓手",
+        "industry": ["互联网"],
+        "real_meaning": "找个由头做事",
+        "red_flag_level": 4,
+        "translation": "没有明确方向，需要你自己找事做",
+        "examples": ["找到业务抓手", "以XX为抓手"]
+      },
+      {
+        "term": "闭环",
+        "industry": ["互联网"],
+        "real_meaning": "从头跟到尾（可能意味着你一个人干所有事）",
+        "red_flag_level": 3,
+        "translation": "你可能要一个人负责全流程，没有分工支持",
+        "examples": ["形成业务闭环", "打造闭环体系"]
+      },
+      {
+        "term": "对齐",
+        "industry": ["互联网"],
+        "real_meaning": "开会统一意见",
+        "red_flag_level": 3,
+        "translation": "大量时间花在开会和沟通上",
+        "examples": ["对齐目标", "拉通对齐"]
+      },
+      {
+        "term": "拉通",
+        "industry": ["互联网"],
+        "real_meaning": "跨部门沟通协调（沟通成本极高）",
+        "red_flag_level": 3,
+        "translation": "你要花大量时间推动其他部门配合，但可能推不动",
+        "examples": ["拉通资源", "拉通各方"]
+      },
+      {
+        "term": "打法",
+        "industry": ["互联网"],
+        "real_meaning": "做事的方法（通常意味着没有成熟方法）",
+        "red_flag_level": 4,
+        "translation": "团队没有成熟的方法论，需要你摸着石头过河",
+        "examples": ["制定打法", "探索新打法"]
+      },
+      {
+        "term": "心智",
+        "industry": ["互联网", "电商"],
+        "real_meaning": "用户认知/品牌印象",
+        "red_flag_level": 3,
+        "translation": "偏品牌和运营概念，与技术无关",
+        "examples": ["占领用户心智", "建立品牌心智"]
+      },
+      {
+        "term": "颗粒度",
+        "industry": ["互联网"],
+        "real_meaning": "细节程度",
+        "red_flag_level": 3,
+        "translation": "可能意味着要做非常琐碎细致的工作",
+        "examples": ["细化颗粒度", "颗粒度不够细"]
+      },
+      {
+        "term": "组合拳",
+        "industry": ["互联网"],
+        "real_meaning": "同时做多件事",
+        "red_flag_level": 3,
+        "translation": "一个人干多个方向的活",
+        "examples": ["打出组合拳", "形成组合拳"]
+      },
+      {
+        "term": "护城河",
+        "industry": ["互联网", "投资"],
+        "real_meaning": "竞争壁垒",
+        "red_flag_level": 2,
+        "translation": "中性词，但出现在JD中往往是在画饼",
+        "examples": ["建立护城河", "加深护城河"]
+      },
+      {
+        "term": "底层逻辑",
+        "industry": ["互联网"],
+        "real_meaning": "基本原理",
+        "red_flag_level": 3,
+        "translation": "通常用来显得自己有深度，实际可能只是基础工作",
+        "examples": ["理解底层逻辑", "底层逻辑思考"]
+      },
+      {
+        "term": "体系化",
+        "industry": ["互联网"],
+        "real_meaning": "把零散的东西整理成系统",
+        "red_flag_level": 3,
+        "translation": "大量文档和流程建设类工作，不是核心业务",
+        "examples": ["体系化建设", "体系化运营"]
+      },
+      {
+        "term": "生态",
+        "industry": ["互联网", "平台型公司"],
+        "real_meaning": "围绕平台的外部合作方",
+        "red_flag_level": 2,
+        "translation": "可能意味着你要对接大量外部合作伙伴，沟通成本高",
+        "examples": ["建设生态", "生态运营"]
+      },
+      {
+        "term": "全链路",
+        "industry": ["互联网"],
+        "real_meaning": "从头到尾的整个流程",
+        "red_flag_level": 3,
+        "translation": "你可能要一个人负责全流程，工作范围很广",
+        "examples": ["全链路优化", "全链路负责"]
+      }
+    ],
+    "隐性信号": [
+      {
+        "term": "弹性工作制",
+        "industry": ["通用"],
+        "real_meaning": "加班但没钱",
+        "red_flag_level": 5,
+        "translation": "下班时间不固定，加班没有加班费",
+        "examples": ["实行弹性工作制"]
+      },
+      {
+        "term": "创业氛围",
+        "industry": ["通用"],
+        "real_meaning": "加班且公司可能随时倒闭",
+        "red_flag_level": 5,
+        "translation": "资源少、压力大、稳定性差",
+        "examples": ["具有创业氛围", "创业型团队"]
+      },
+      {
+        "term": "结果导向",
+        "industry": ["通用"],
+        "real_meaning": "只看KPI，过程不管你",
+        "red_flag_level": 4,
+        "translation": "没有过程管理，你只能自己摸索，做好了功劳不是你的，做差了你背锅",
+        "examples": ["结果导向的工作方式"]
+      },
+      {
+        "term": "扁平管理",
+        "industry": ["通用"],
+        "real_meaning": "没有明确的晋升通道",
+        "red_flag_level": 3,
+        "translation": "层级少=晋升机会少，你的成长可能停滞",
+        "examples": ["扁平化管理", "组织扁平"]
+      },
+      {
+        "term": "福利优厚",
+        "industry": ["通用"],
+        "real_meaning": "没什么值得具体写的福利",
+        "red_flag_level": 4,
+        "translation": "如果有具体福利一定会写出来，不写就是没有",
+        "examples": ["福利优厚", "待遇优厚"]
+      },
+      {
+        "term": "广阔发展空间",
+        "industry": ["通用"],
+        "real_meaning": "没想好或者根本没空间",
+        "red_flag_level": 5,
+        "translation": "空话，没有任何实际承诺",
+        "examples": ["广阔的发展空间", "无限可能"]
+      },
+      {
+        "term": "薪资面议",
+        "industry": ["通用"],
+        "real_meaning": "底薪可能很低",
+        "red_flag_level": 4,
+        "translation": "不写薪资范围通常意味着薪资缺乏竞争力",
+        "examples": ["薪资面议"]
+      },
+      {
+        "term": "能者多劳",
+        "industry": ["通用"],
+        "real_meaning": "多干活不多给钱",
+        "red_flag_level": 5,
+        "translation": "你会被分配更多工作，但不会得到更多报酬",
+        "examples": ["能者多劳"]
+      },
+      {
+        "term": "拥抱变化",
+        "industry": ["互联网", "阿里系"],
+        "real_meaning": "你的职责会随时变",
+        "red_flag_level": 4,
+        "translation": "入职后可能被调到完全不同的岗位",
+        "examples": ["拥抱变化", "适应变化"]
+      },
+      {
+        "term": "自我驱动",
+        "industry": ["通用"],
+        "real_meaning": "没人带你，自己摸索",
+        "red_flag_level": 3,
+        "translation": "缺乏培训和指导，你需要自己找方向",
+        "examples": ["自我驱动力强", "具有自驱精神"]
+      },
+      {
+        "term": "抗压能力强",
+        "industry": ["通用"],
+        "real_meaning": "压力很大",
+        "red_flag_level": 4,
+        "translation": "工作强度高、deadline紧、可能经常加班",
+        "examples": ["抗压能力强", "能承受较大压力"]
+      },
+      {
+        "term": "具有创业精神",
+        "industry": ["通用"],
+        "real_meaning": "一个人当多个人用",
+        "red_flag_level": 4,
+        "translation": "资源不足，需要你身兼多职",
+        "examples": ["具有创业精神", "创业者心态"]
+      }
+    ],
+    "技术虚词": [
+      {
+        "term": "精通",
+        "industry": ["技术"],
+        "real_meaning": "JD中=用过；实际=有深入理解并能解决复杂问题",
+        "red_flag_level": 3,
+        "translation": "JD写'精通'往往只是'用过'的意思，不要被吓退",
+        "examples": ["精通Java", "精通前端开发"]
+      },
+      {
+        "term": "熟悉",
+        "industry": ["技术"],
+        "real_meaning": "JD中=听说过；实际=有实际项目经验",
+        "red_flag_level": 2,
+        "translation": "JD写'熟悉'通常门槛不高",
+        "examples": ["熟悉MySQL", "熟悉分布式系统"]
+      },
+      {
+        "term": "了解",
+        "industry": ["技术"],
+        "real_meaning": "JD中=查过文档；实际=知道概念",
+        "red_flag_level": 1,
+        "translation": "最低门槛，知道概念就行",
+        "examples": ["了解Docker", "了解机器学习"]
+      },
+      {
+        "term": "有经验者优先",
+        "industry": ["通用"],
+        "real_meaning": "没经验也行（门槛低）",
+        "red_flag_level": 2,
+        "translation": "这个要求不是硬性门槛",
+        "examples": ["有相关经验者优先"]
+      },
+      {
+        "term": "良好的沟通能力",
+        "industry": ["技术"],
+        "real_meaning": "要花大量时间开会/对接",
+        "red_flag_level": 2,
+        "translation": "技术岗强调沟通=沟通成本高，纯写代码的时间少",
+        "examples": ["具有良好的沟通能力"]
+      },
+      {
+        "term": "技术栈广泛",
+        "industry": ["技术"],
+        "real_meaning": "什么都要会一点，但都不深",
+        "red_flag_level": 3,
+        "translation": "可能意味着技术深度不够，工作内容杂",
+        "examples": ["技术栈广泛", "掌握多种技术"]
+      }
+    ],
+    "JD包装动词": [
+      {
+        "term": "协助",
+        "industry": ["通用"],
+        "real_meaning": "你是执行者，不是决策者",
+        "red_flag_level": 3,
+        "translation": "你没有主导权，只是配合别人",
+        "examples": ["协助完成", "协助推进"]
+      },
+      {
+        "term": "配合",
+        "industry": ["通用"],
+        "real_meaning": "你的工作是服务其他团队的",
+        "red_flag_level": 3,
+        "translation": "你是支撑角色，不是核心角色",
+        "examples": ["配合业务方", "配合团队"]
+      },
+      {
+        "term": "跟进",
+        "industry": ["通用"],
+        "real_meaning": "催别人干活或跟踪进度",
+        "red_flag_level": 3,
+        "translation": "项目管理类杂活，不是核心产出",
+        "examples": ["跟进项目进度", "跟进落地"]
+      },
+      {
+        "term": "支撑",
+        "industry": ["通用"],
+        "real_meaning": "你是后勤，不是主力",
+        "red_flag_level": 4,
+        "translation": "离核心业务远，资源倾斜少",
+        "examples": ["支撑业务发展", "技术支撑"]
+      },
+      {
+        "term": "参与",
+        "industry": ["通用"],
+        "real_meaning": "你可能只是旁听或打杂",
+        "red_flag_level": 2,
+        "translation": "不一定是核心贡献者",
+        "examples": ["参与架构设计", "参与方案制定"]
+      }
+    ]
+  }
+}
